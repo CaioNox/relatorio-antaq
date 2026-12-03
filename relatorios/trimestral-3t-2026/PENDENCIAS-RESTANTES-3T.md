@@ -10,7 +10,7 @@ Base (Tabela de Conferência oficial): ouvidoria 417 (372 resp., 45 arq., 12 enc
 
 | Arquivo | Slide | Dados necessários | Hoje mostra (1T) |
 |---|---|---|---|
-| slide-17 | Omnichannel | Total do trimestre; atendimentos de Jul, Ago e Set | 405 · 152/123/130 |
+| slide-17 | Omnichannel | Total do trimestre; atendimentos de Jul, Ago e Set | 493 · 157/179/157 |
 | slide-25 | Manifestações por canal | Internet, E-mail, WhatsApp, Telefone, Outros — total e por mês (devem somar 417) | 215/57/22/7/3 = 304 |
 | slide-27 | Fluxo das respondidas | Das 372 respondidas: quantas pela Ouvidoria/demais unidades, quantas pela SFC, quantas da SFC viraram processos sancionadores | 258 · 106 · 152 · 103 (subtítulo ainda diz "1º trimestre") |
 | slide-28 | Destaques / temas recorrentes | Ranking de temas e subtemas das 417 manifestações (total por tema e por subtema) | 304, temas do 1T |
@@ -18,7 +18,7 @@ Base (Tabela de Conferência oficial): ouvidoria 417 (372 resp., 45 arq., 12 enc
 | slide-33 | Histórico LAI | Tempo médio de resposta do 3T de 2023, 2024 e 2025 | 5 · 6 · 3,7 dias |
 | slide-34 | Transparência ativa | Nota/ranking e nº de quesitos cumpridos no Painel LAI | 100% · 49/49 |
 | slide-35 | Respostas por unidade | Nº de respostas por unidade (SFC, SOG, SEPH, SAF, OUV, PFA, SRG, GAB, SESGI, SGE e subunidades) | Valores do 1T |
-| slide-40 | Destaques do trimestre | Omnichannel (total e Jul/Set) — vem do slide-17 | 405 · 152 · 130 |
+| slide-40 | Destaques do trimestre | Omnichannel (total e Jul/Set) — vem do slide-17 | 493 · 157 · 179 · 157 |
 
 ## Textos (não dependem de número)
 - slide-01 Ficha técnica: conferir data de corte (hoje 25/09/2026, vinda do semestral)
