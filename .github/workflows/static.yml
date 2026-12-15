@@ -33,6 +33,18 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # Base de conhecimento (versão em texto para agentes de IA).
+      # Se falhar, o deploy segue com a última base válida que está no repositório.
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar base de conhecimento
+        continue-on-error: true
+        run: |
+          pip install playwright beautifulsoup4 lxml
+          python -m playwright install --with-deps chromium
+          python ferramentas/gerar_base_conhecimento.py
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
