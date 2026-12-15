@@ -1,6 +1,6 @@
 # Revisão aplicada — Relatório do 1º Semestre/2026
 
-**Data:** 14/12/2026 · **Branch:** `revisao-semestral-2026` (criada a partir de `origin/main`) · **Sem commit e sem push.**
+**Data:** 14/12/2026, atualizado em 15/12/2026 · **Branch:** `revisao-semestral-2026` (criada a partir de `origin/main`).
 
 ## Resumo
 
@@ -9,7 +9,7 @@
 | Aplicado | 1, 2, 9, 10, 12, 13, 14, 15, 16, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35 |
 | Aplicado com ajuste | 3, 4, 6, 8, 11, 17, 18, 19, 22, 33 |
 | Não aplicado | — |
-| Pendente | 5, 7, 23 (inteiros) e partes dos itens 3, 4, 6, 11, 17, 18, 19 |
+| Pendente | 5, 7, 22, 23 (ver "Segunda rodada" abaixo) |
 
 ## Tabela
 
@@ -66,6 +66,20 @@
 | 19 | Vigência do PDA | STAI |
 | 22 | Aceite da nova redação de "Denúncia" | Ouvidoria / SFC |
 | 23 | Definição única de demurrage/detention | SFC |
+
+## Segunda rodada (15/12/2026): pendentes resolvidos
+
+| Item | Decisão |
+|---|---|
+| 3 | Grupo do gráfico do `slide-08` renomeado para "Cobranças Abusivas" (igual ao slide-09 e ao 3T). Os subitens, incluindo "Tarifa Portuária Abusiva", ficam. O card "Cobrança Portuária Abusiva" do glossário não mudou |
+| 4 | `slide-05` mantém "614 recebidas" (399 + 215 = 614). Os dois cartões passam de "respondidas" para "tratadas", porque arquivadas não são respondidas |
+| 6 | 2023 = 300 pedidos LAI confirmado pelo usuário |
+| 11 | Slide 29 (`slide-08`) renomeado para "Manifestações do Semestre" no título, no sumário e na capa do bloco 3. O usuário escreveu "Manifestações do Trimestre"; foi usado "Semestre" por ser o deck semestral |
+| 17 | Mantida a frase atual da PN CGU 116/2024 (texto literal do DOU não localizado) |
+| 18 | Nota de revogação parcial no card do Decreto 9.690: Decreto 9.716/2019 (art. 30, §§ 1º a 4º, do 7.724) e Decreto 11.527/2023 (art. 7º). Conferir o texto vigente no Planalto |
+| 19 | "bienal" mantido pelo usuário no verbete do PDA |
+
+**Ainda pendentes:** 5 (recursos LAI e tempo médio do semestre), 7 (selo "Transparência passiva" e posição do slide Respostas por Unidade), 22 (aceite da área para o verbete Denúncia) e 23 (definição da SFC para demurrage/detention).
 
 ## Registro para o 3T
 
