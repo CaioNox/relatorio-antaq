@@ -178,8 +178,8 @@
 
       <div class="chart-card flex flex-col">
         <p class="text-brand-primary font-montserrat font-bold text-xl mb-1 flex items-center gap-6"><i
-            class="fas fa-circle-pie slice text-brand-secondary"></i> Composição das Demandas no Fala.BR</p>
-        <div class="flex-1 relative"><canvas id="chartFalaPerfil" role="img" aria-label="Gráfico de rosca: composição das demandas do Fala.BR — Manifestações (Painel Resolveu) 417, LAI (Acesso à Informação) 148, total 565"></canvas></div>
+            class="fas fa-circle-pie slice text-brand-secondary"></i> Composição das Demandas (Fala.BR e Informa.BR)</p>
+        <div class="flex-1 relative"><canvas id="chartFalaPerfil" role="img" aria-label="Gráfico de rosca: composição das demandas do Fala.BR e do Informa.BR — Manifestações (Painel Resolveu) 417, LAI (Acesso à Informação) 148, total 565"></canvas></div>
       </div>
 
 
@@ -192,7 +192,7 @@
           </p>
           <p class="text-gray-600 txt-bloco"
             style="font-size:.66rem; line-height:1.35; text-align:justify; text-indent:1.5em; margin:0;">
-            As <span id="totalFalaTexto">565</span> demandas recebidas pela Ouvidoria da ANTAQ neste trimestre chegaram por meio da plataforma Fala.BR e
+            As <span id="totalFalaTexto">565</span> demandas recebidas pela Ouvidoria da ANTAQ neste trimestre chegaram por meio do Fala.BR (manifestações de ouvidoria) e do Informa.BR (pedidos de acesso à informação) e
             se distribuem conforme a sua natureza: de um lado, os pedidos de acesso à informação, amparados pela Lei de
             Acesso à Informação (LAI); de outro, as manifestações de ouvidoria — denúncias, reclamações, solicitações,
             sugestões e elogios. Essa classificação define o fluxo de tratamento e o painel oficial em que cada tipo de
@@ -211,7 +211,7 @@
           <div class="flex items-center justify-center gap-2 mt-1">
             <div style="width:9px;height:9px;border-radius:3px;background:#103050;"></div>
             <span class="text-brand-primary font-bold text-xl" id="pctResolveu">73,81%</span>
-            <span class="text-gray-400 text-xs">do total Fala.BR</span>
+            <span class="text-gray-400 text-xs">do total de demandas</span>
           </div>
         </div>
 
@@ -228,7 +228,7 @@
           <div class="flex items-center justify-center gap-2 mt-1">
             <div style="width:9px;height:9px;border-radius:3px;background:#0070C0;"></div>
             <span class="text-brand-secondary font-bold text-xl" id="pctLai">26,19%</span>
-            <span class="text-gray-400 text-xs">do total Fala.BR</span>
+            <span class="text-gray-400 text-xs">do total de demandas</span>
           </div>
         </div>
       </div>
@@ -303,7 +303,7 @@
       if (!window.A11y) return;
       A11y.renderChartFallbackTable(
         document.getElementById('chartFalaPerfil'),
-        'Composição das demandas do Fala.BR',
+        'Composição das demandas (Fala.BR e Informa.BR)',
         ['Categoria', 'Quantidade'],
         falaPerfilLabels.map((l, i) => [l, String(falaPerfilData[i])])
       );
